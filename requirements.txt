@@ -1,0 +1,9 @@
+# IRIS for Health 2026 — FastMCP v3 MCP Server
+fastmcp>=3.2.4,<4
+httpx
+websockets
+anthropic
+
+# Dev / testing
+pytest
+pytest-asyncio
